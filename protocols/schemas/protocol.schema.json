@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://karma-ai.local/schemas/protocol.schema.json",
+  "title": "KARMA AI Task Protocol Schema",
+  "type": "object",
+  "required": [
+    "protocol_id",
+    "version",
+    "status",
+    "source_type",
+    "title",
+    "steps",
+    "rules",
+    "authority",
+    "output"
+  ],
+  "properties": {
+    "protocol_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "status": { "type": "string", "enum": ["draft", "validated", "published", "deprecated", "archived"] },
+    "source_type": { "type": "string", "enum": ["synthetic", "official"] },
+    "title": { "type": "string", "minLength": 3 },
+    "description": { "type": "string" },
+    "disclaimer": { "type": "string" },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "step_order", "title", "required", "fields"],
+        "properties": {
+          "id": { "type": "string" },
+          "step_order": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string" },
+          "guidance": { "type": "string" },
+          "required": { "type": "boolean" },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "label", "type", "required"],
+              "properties": {
+                "id": { "type": "string" },
+                "label": { "type": "string" },
+                "type": { "type": "string", "enum": ["string", "number", "decimal", "boolean", "enum", "date"] },
+                "required": { "type": "boolean" },
+                "evidence_required": { "type": "boolean" },
+                "exact_match_required": { "type": "boolean" },
+                "requires_confirmation": { "type": "boolean" },
+                "unit": { "type": ["string", "null"] },
+                "allowed_units": { "type": "array", "items": { "type": "string" } },
+                "allowed_values": { "type": "array", "items": { "type": "string" } }
+              }
+            }
+          },
+          "evidence_requirements": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "media_type", "min_count"],
+              "properties": {
+                "id": { "type": "string" },
+                "media_type": { "type": "string", "enum": ["image", "audio", "document"] },
+                "min_count": { "type": "integer", "minimum": 0 },
+                "quality_checks": { "type": "array", "items": { "type": "string" } },
+                "description": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type"],
+        "properties": {
+          "id": { "type": "string" },
+          "version": { "type": "string" },
+          "type": {
+            "type": "string",
+            "enum": [
+              "required",
+              "range",
+              "allowed_values",
+              "exact_match",
+              "cross_field_equality",
+              "cross_modal_consistency",
+              "conditional_required",
+              "evidence_required",
+              "calculation",
+              "escalation_trigger"
+            ]
+          },
+          "field": { "type": "string" },
+          "target_field": { "type": "string" },
+          "min": { "type": "number" },
+          "max": { "type": "number" },
+          "allowed_values": { "type": "array", "items": { "type": "string" } },
+          "formula": { "type": "string" },
+          "unit": { "type": ["string", "null"] },
+          "severity": { "type": "string", "enum": ["informational", "minor", "major", "blocking", "requires_expert_review"] },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "authority": {
+      "type": "object",
+      "required": ["allow_professional_certification", "prohibited_conclusions"],
+      "properties": {
+        "allow_professional_certification": { "type": "boolean", "const": false },
+        "prohibited_conclusions": { "type": "array", "items": { "type": "string" } },
+        "refusal_template": { "type": "string" }
+      }
+    },
+    "output": {
+      "type": "object",
+      "required": ["format"],
+      "properties": {
+        "format": { "type": "string", "const": "task_completion_quality_dossier" }
+      }
+    }
+  }
+}

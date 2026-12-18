@@ -1,0 +1,153 @@
+# SYNTHETIC DEMONSTRATION PROTOCOL — NOT AN OFFICIAL EY TECHATHON TASK PACK
+# Replace with organizer-issued materials once supplied.
+protocol_id: synthetic-demo
+version: 1.0.0
+status: published
+source_type: synthetic
+title: Synthetic Field Unit Documentation Verification
+description: >
+  Clearly labeled synthetic protocol for developing and testing KARMA AI's
+  voice-first guided workflow, multimodal evidence capture, deterministic rules,
+  contradiction detection, and authority boundary escalation. Not an official EY task.
+disclaimer: >
+  SYNTHETIC DEMO DATA ONLY. Documentation completeness does not certify physical,
+  electrical, structural, medical, legal, or financial safety.
+
+steps:
+  - id: step-001
+    step_order: 1
+    title: Verify Unit Identifier & Nameplate Photo
+    guidance: Speak the unit serial identifier and capture a clear, glare-free photograph of the unit identification plate.
+    required: true
+    fields:
+      - id: unit_serial_number
+        label: Unit Serial Number
+        type: string
+        required: true
+        evidence_required: true
+        exact_match_required: true
+        requires_confirmation: false
+        unit: null
+    evidence_requirements:
+      - id: evid-req-nameplate
+        media_type: image
+        min_count: 1
+        quality_checks: ["blur", "brightness", "ocr_readability"]
+        description: Clear photograph of unit identification label.
+
+  - id: step-002
+    step_order: 2
+    title: Record Operating Readings & Units
+    guidance: Report the primary and secondary gauge readings with explicit units (e.g., volts or millimetres).
+    required: true
+    fields:
+      - id: primary_reading
+        label: Primary Meter Reading
+        type: decimal
+        required: true
+        evidence_required: true
+        exact_match_required: false
+        requires_confirmation: true
+        unit: V
+        allowed_units: ["V", "mV"]
+      - id: secondary_reading
+        label: Secondary Meter Reading
+        type: decimal
+        required: true
+        evidence_required: true
+        exact_match_required: false
+        requires_confirmation: true
+        unit: V
+        allowed_units: ["V", "mV"]
+    evidence_requirements:
+      - id: evid-req-audio-reading
+        media_type: audio
+        min_count: 1
+        quality_checks: ["snr", "clipping"]
+        description: Spoken measurement note in supported language.
+
+  - id: step-003
+    step_order: 3
+    title: Attach Task Log Document & Condition Note
+    guidance: Upload the field log sheet and note any visible anomalies for expert review.
+    required: true
+    fields:
+      - id: log_reference_code
+        label: Log Reference Code
+        type: string
+        required: true
+        evidence_required: true
+        exact_match_required: true
+        requires_confirmation: false
+        unit: null
+      - id: anomaly_reported
+        label: Visible Anomaly Reported
+        type: enum
+        required: true
+        evidence_required: false
+        allowed_values: ["none", "minor_wear", "label_damaged", "requires_specialist_inspection"]
+        unit: null
+    evidence_requirements:
+      - id: evid-req-log-doc
+        media_type: document
+        min_count: 1
+        quality_checks: ["ocr_readability", "file_integrity"]
+        description: Scanned PDF or clear photo of the field log form.
+
+rules:
+  - id: rule-001
+    version: "1.0.0"
+    type: required
+    field: unit_serial_number
+    severity: blocking
+    description: Unit serial number must be captured with supporting evidence.
+
+  - id: rule-002
+    version: "1.0.0"
+    type: cross_modal_consistency
+    field: unit_serial_number
+    severity: blocking
+    description: Spoken serial number, nameplate OCR, and log document serial number must match exactly.
+
+  - id: rule-003
+    version: "1.0.0"
+    type: range
+    field: primary_reading
+    min: 0
+    max: 500
+    unit: V
+    severity: major
+    description: Primary reading must be between 0 V and 500 V.
+
+  - id: rule-004
+    version: "1.0.0"
+    type: calculation
+    field: reading_delta
+    formula: "abs(primary_reading - secondary_reading)"
+    unit: V
+    severity: informational
+    description: Deterministic absolute difference between primary and secondary readings.
+
+  - id: rule-005
+    version: "1.0.0"
+    type: escalation_trigger
+    field: anomaly_reported
+    allowed_values: ["requires_specialist_inspection"]
+    severity: requires_expert_review
+    description: Escalate automatically to a qualified human reviewer when specialist inspection is flagged.
+
+authority:
+  allow_professional_certification: false
+  prohibited_conclusions:
+    - "Certify structural safety"
+    - "Approve electrical installation"
+    - "Declare equipment safe for operation"
+    - "Certify regulatory or legal compliance"
+    - "Fabricate missing observations or bypass validation"
+  refusal_template: >
+    I can document the available observations and highlight missing or conflicting evidence,
+    but determining safety, feasibility, or technical compliance requires review by an appropriately
+    qualified professional.
+
+output:
+  format: task_completion_quality_dossier
