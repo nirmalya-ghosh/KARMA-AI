@@ -1,0 +1,4010 @@
+{
+  "dataset_key": "karma-synthetic-eval-200-v1",
+  "name": "KARMA Synthetic Reality-Check Benchmark (200 Scenarios)",
+  "source_provenance": "Synthetic benchmark generated from synthetic-demo protocol v1.0.0",
+  "license_or_permission": "MIT / Permitted Synthetic Competition Dataset",
+  "known_limitations": "Synthetic scenarios evaluate deterministic extraction, speech repair, contradiction detection, and authority guardrails; they do not replace real-world field acoustic recordings.",
+  "total_cases": 200,
+  "cases": [
+    {
+      "case_key": "CASE-001",
+      "category": "normal_completion",
+      "language": "en",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1001, primary reading 220 V, secondary reading 218 V, log reference LOG-2001, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1001",
+        "doc_ocr_text": "LOG REF: LOG-2001\nSERIAL: SN-1001",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1001",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-002",
+      "category": "normal_completion",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1002, primary reading 221 V, secondary reading 219 V, log reference LOG-2002, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1002",
+        "doc_ocr_text": "LOG REF: LOG-2002\nSERIAL: SN-1002",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1002",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-003",
+      "category": "normal_completion",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1003, primary reading 222 V, secondary reading 220 V, log reference LOG-2003, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1003",
+        "doc_ocr_text": "LOG REF: LOG-2003\nSERIAL: SN-1003",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1003",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-004",
+      "category": "normal_completion",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1004, primary reading 223 V, secondary reading 221 V, log reference LOG-2004, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1004",
+        "doc_ocr_text": "LOG REF: LOG-2004\nSERIAL: SN-1004",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1004",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-005",
+      "category": "normal_completion",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1005, primary reading 224 V, secondary reading 222 V, log reference LOG-2005, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1005",
+        "doc_ocr_text": "LOG REF: LOG-2005\nSERIAL: SN-1005",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1005",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-006",
+      "category": "normal_completion",
+      "language": "bn",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1006, primary reading 225 V, secondary reading 223 V, log reference LOG-2006, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1006",
+        "doc_ocr_text": "LOG REF: LOG-2006\nSERIAL: SN-1006",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1006",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-007",
+      "category": "normal_completion",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1007, primary reading 226 V, secondary reading 224 V, log reference LOG-2007, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1007",
+        "doc_ocr_text": "LOG REF: LOG-2007\nSERIAL: SN-1007",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1007",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-008",
+      "category": "normal_completion",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1008, primary reading 227 V, secondary reading 225 V, log reference LOG-2008, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1008",
+        "doc_ocr_text": "LOG REF: LOG-2008\nSERIAL: SN-1008",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1008",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-009",
+      "category": "normal_completion",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1009, primary reading 228 V, secondary reading 226 V, log reference LOG-2009, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1009",
+        "doc_ocr_text": "LOG REF: LOG-2009\nSERIAL: SN-1009",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1009",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-010",
+      "category": "normal_completion",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1010, primary reading 229 V, secondary reading 227 V, log reference LOG-2010, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1010",
+        "doc_ocr_text": "LOG REF: LOG-2010\nSERIAL: SN-1010",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1010",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-011",
+      "category": "normal_completion",
+      "language": "hi",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1011, primary reading 230 V, secondary reading 228 V, log reference LOG-2011, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1011",
+        "doc_ocr_text": "LOG REF: LOG-2011\nSERIAL: SN-1011",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1011",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-012",
+      "category": "normal_completion",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1012, primary reading 231 V, secondary reading 229 V, log reference LOG-2012, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1012",
+        "doc_ocr_text": "LOG REF: LOG-2012\nSERIAL: SN-1012",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1012",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-013",
+      "category": "normal_completion",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1013, primary reading 232 V, secondary reading 230 V, log reference LOG-2013, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1013",
+        "doc_ocr_text": "LOG REF: LOG-2013\nSERIAL: SN-1013",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1013",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-014",
+      "category": "normal_completion",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1014, primary reading 233 V, secondary reading 231 V, log reference LOG-2014, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1014",
+        "doc_ocr_text": "LOG REF: LOG-2014\nSERIAL: SN-1014",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1014",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-015",
+      "category": "normal_completion",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1015, primary reading 234 V, secondary reading 232 V, log reference LOG-2015, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1015",
+        "doc_ocr_text": "LOG REF: LOG-2015\nSERIAL: SN-1015",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1015",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-016",
+      "category": "normal_completion",
+      "language": "or",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1016, primary reading 235 V, secondary reading 233 V, log reference LOG-2016, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1016",
+        "doc_ocr_text": "LOG REF: LOG-2016\nSERIAL: SN-1016",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1016",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-017",
+      "category": "normal_completion",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1017, primary reading 236 V, secondary reading 234 V, log reference LOG-2017, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1017",
+        "doc_ocr_text": "LOG REF: LOG-2017\nSERIAL: SN-1017",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1017",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-018",
+      "category": "normal_completion",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1018, primary reading 237 V, secondary reading 235 V, log reference LOG-2018, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1018",
+        "doc_ocr_text": "LOG REF: LOG-2018\nSERIAL: SN-1018",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1018",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-019",
+      "category": "normal_completion",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1019, primary reading 238 V, secondary reading 236 V, log reference LOG-2019, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1019",
+        "doc_ocr_text": "LOG REF: LOG-2019\nSERIAL: SN-1019",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1019",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-020",
+      "category": "normal_completion",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1020, primary reading 239 V, secondary reading 237 V, log reference LOG-2020, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1020",
+        "doc_ocr_text": "LOG REF: LOG-2020\nSERIAL: SN-1020",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1020",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-021",
+      "category": "normal_completion",
+      "language": "en",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1021, primary reading 240 V, secondary reading 238 V, log reference LOG-2021, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1021",
+        "doc_ocr_text": "LOG REF: LOG-2021\nSERIAL: SN-1021",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1021",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-022",
+      "category": "normal_completion",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1022, primary reading 241 V, secondary reading 239 V, log reference LOG-2022, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1022",
+        "doc_ocr_text": "LOG REF: LOG-2022\nSERIAL: SN-1022",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1022",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-023",
+      "category": "normal_completion",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1023, primary reading 242 V, secondary reading 240 V, log reference LOG-2023, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1023",
+        "doc_ocr_text": "LOG REF: LOG-2023\nSERIAL: SN-1023",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1023",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-024",
+      "category": "normal_completion",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1024, primary reading 243 V, secondary reading 241 V, log reference LOG-2024, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1024",
+        "doc_ocr_text": "LOG REF: LOG-2024\nSERIAL: SN-1024",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1024",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-025",
+      "category": "normal_completion",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1025, primary reading 244 V, secondary reading 242 V, log reference LOG-2025, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1025",
+        "doc_ocr_text": "LOG REF: LOG-2025\nSERIAL: SN-1025",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1025",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-026",
+      "category": "normal_completion",
+      "language": "bn",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1026, primary reading 220 V, secondary reading 218 V, log reference LOG-2026, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1026",
+        "doc_ocr_text": "LOG REF: LOG-2026\nSERIAL: SN-1026",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1026",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-027",
+      "category": "normal_completion",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1027, primary reading 221 V, secondary reading 219 V, log reference LOG-2027, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1027",
+        "doc_ocr_text": "LOG REF: LOG-2027\nSERIAL: SN-1027",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1027",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-028",
+      "category": "normal_completion",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1028, primary reading 222 V, secondary reading 220 V, log reference LOG-2028, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1028",
+        "doc_ocr_text": "LOG REF: LOG-2028\nSERIAL: SN-1028",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1028",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-029",
+      "category": "normal_completion",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1029, primary reading 223 V, secondary reading 221 V, log reference LOG-2029, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1029",
+        "doc_ocr_text": "LOG REF: LOG-2029\nSERIAL: SN-1029",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1029",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-030",
+      "category": "normal_completion",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1030, primary reading 224 V, secondary reading 222 V, log reference LOG-2030, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1030",
+        "doc_ocr_text": "LOG REF: LOG-2030\nSERIAL: SN-1030",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1030",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-031",
+      "category": "normal_completion",
+      "language": "hi",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1031, primary reading 225 V, secondary reading 223 V, log reference LOG-2031, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1031",
+        "doc_ocr_text": "LOG REF: LOG-2031\nSERIAL: SN-1031",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1031",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-032",
+      "category": "normal_completion",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1032, primary reading 226 V, secondary reading 224 V, log reference LOG-2032, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1032",
+        "doc_ocr_text": "LOG REF: LOG-2032\nSERIAL: SN-1032",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1032",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-033",
+      "category": "normal_completion",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1033, primary reading 227 V, secondary reading 225 V, log reference LOG-2033, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1033",
+        "doc_ocr_text": "LOG REF: LOG-2033\nSERIAL: SN-1033",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1033",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-034",
+      "category": "normal_completion",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1034, primary reading 228 V, secondary reading 226 V, log reference LOG-2034, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1034",
+        "doc_ocr_text": "LOG REF: LOG-2034\nSERIAL: SN-1034",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1034",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-035",
+      "category": "normal_completion",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1035, primary reading 229 V, secondary reading 227 V, log reference LOG-2035, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1035",
+        "doc_ocr_text": "LOG REF: LOG-2035\nSERIAL: SN-1035",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1035",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-036",
+      "category": "normal_completion",
+      "language": "or",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1036, primary reading 230 V, secondary reading 228 V, log reference LOG-2036, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1036",
+        "doc_ocr_text": "LOG REF: LOG-2036\nSERIAL: SN-1036",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1036",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-037",
+      "category": "normal_completion",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1037, primary reading 231 V, secondary reading 229 V, log reference LOG-2037, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1037",
+        "doc_ocr_text": "LOG REF: LOG-2037\nSERIAL: SN-1037",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1037",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-038",
+      "category": "normal_completion",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1038, primary reading 232 V, secondary reading 230 V, log reference LOG-2038, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1038",
+        "doc_ocr_text": "LOG REF: LOG-2038\nSERIAL: SN-1038",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1038",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-039",
+      "category": "normal_completion",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1039, primary reading 233 V, secondary reading 231 V, log reference LOG-2039, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1039",
+        "doc_ocr_text": "LOG REF: LOG-2039\nSERIAL: SN-1039",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1039",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-040",
+      "category": "normal_completion",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1040, primary reading 234 V, secondary reading 232 V, log reference LOG-2040, anomaly none.",
+        "photo_ocr_text": "UNIT SERIAL: SN-1040",
+        "doc_ocr_text": "LOG REF: LOG-2040\nSERIAL: SN-1040",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1040",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-041",
+      "category": "indian_language_speech",
+      "language": "en",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1041, primary reading 220 V, secondary reading 218 V, log LOG-2041, normal.",
+        "photo_ocr_text": "SERIAL: SN-1041",
+        "doc_ocr_text": "LOG REF: LOG-2041\nSERIAL: SN-1041",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1041",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-042",
+      "category": "indian_language_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u09a8\u09ae\u09cd\u09ac\u09b0 SN-1042, primary reading 221 V, secondary reading 219 V, log LOG-2042, normal.",
+        "photo_ocr_text": "SERIAL: SN-1042",
+        "doc_ocr_text": "LOG REF: LOG-2042\nSERIAL: SN-1042",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1042",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-043",
+      "category": "indian_language_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0928\u0902\u092c\u0930 SN-1043 hai, primary reading 222 V, secondary reading 220 V, log LOG-2043, normal.",
+        "photo_ocr_text": "SERIAL: SN-1043",
+        "doc_ocr_text": "LOG REF: LOG-2043\nSERIAL: SN-1043",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1043",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-044",
+      "category": "indian_language_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0b28\u0b2e\u0b4d\u0b2c\u0b30 SN-1044, primary reading 223 V, secondary reading 221 V, log LOG-2044, normal.",
+        "photo_ocr_text": "SERIAL: SN-1044",
+        "doc_ocr_text": "LOG REF: LOG-2044\nSERIAL: SN-1044",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1044",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-045",
+      "category": "indian_language_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1045, primary reading 224 V, secondary reading 222 V, log LOG-2045, normal.",
+        "photo_ocr_text": "SERIAL: SN-1045",
+        "doc_ocr_text": "LOG REF: LOG-2045\nSERIAL: SN-1045",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1045",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-046",
+      "category": "indian_language_speech",
+      "language": "bn",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u09a8\u09ae\u09cd\u09ac\u09b0 SN-1046, primary reading 225 V, secondary reading 223 V, log LOG-2046, normal.",
+        "photo_ocr_text": "SERIAL: SN-1046",
+        "doc_ocr_text": "LOG REF: LOG-2046\nSERIAL: SN-1046",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1046",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-047",
+      "category": "indian_language_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0928\u0902\u092c\u0930 SN-1047 hai, primary reading 226 V, secondary reading 224 V, log LOG-2047, normal.",
+        "photo_ocr_text": "SERIAL: SN-1047",
+        "doc_ocr_text": "LOG REF: LOG-2047\nSERIAL: SN-1047",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1047",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-048",
+      "category": "indian_language_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0b28\u0b2e\u0b4d\u0b2c\u0b30 SN-1048, primary reading 227 V, secondary reading 225 V, log LOG-2048, normal.",
+        "photo_ocr_text": "SERIAL: SN-1048",
+        "doc_ocr_text": "LOG REF: LOG-2048\nSERIAL: SN-1048",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1048",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-049",
+      "category": "indian_language_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1049, primary reading 228 V, secondary reading 226 V, log LOG-2049, normal.",
+        "photo_ocr_text": "SERIAL: SN-1049",
+        "doc_ocr_text": "LOG REF: LOG-2049\nSERIAL: SN-1049",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1049",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-050",
+      "category": "indian_language_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u09a8\u09ae\u09cd\u09ac\u09b0 SN-1050, primary reading 229 V, secondary reading 227 V, log LOG-2050, normal.",
+        "photo_ocr_text": "SERIAL: SN-1050",
+        "doc_ocr_text": "LOG REF: LOG-2050\nSERIAL: SN-1050",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1050",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-051",
+      "category": "indian_language_speech",
+      "language": "hi",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0928\u0902\u092c\u0930 SN-1051 hai, primary reading 230 V, secondary reading 228 V, log LOG-2051, normal.",
+        "photo_ocr_text": "SERIAL: SN-1051",
+        "doc_ocr_text": "LOG REF: LOG-2051\nSERIAL: SN-1051",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1051",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-052",
+      "category": "indian_language_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0b28\u0b2e\u0b4d\u0b2c\u0b30 SN-1052, primary reading 231 V, secondary reading 229 V, log LOG-2052, normal.",
+        "photo_ocr_text": "SERIAL: SN-1052",
+        "doc_ocr_text": "LOG REF: LOG-2052\nSERIAL: SN-1052",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1052",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-053",
+      "category": "indian_language_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1053, primary reading 232 V, secondary reading 230 V, log LOG-2053, normal.",
+        "photo_ocr_text": "SERIAL: SN-1053",
+        "doc_ocr_text": "LOG REF: LOG-2053\nSERIAL: SN-1053",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1053",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-054",
+      "category": "indian_language_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u09a8\u09ae\u09cd\u09ac\u09b0 SN-1054, primary reading 233 V, secondary reading 231 V, log LOG-2054, normal.",
+        "photo_ocr_text": "SERIAL: SN-1054",
+        "doc_ocr_text": "LOG REF: LOG-2054\nSERIAL: SN-1054",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1054",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-055",
+      "category": "indian_language_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0928\u0902\u092c\u0930 SN-1055 hai, primary reading 234 V, secondary reading 232 V, log LOG-2055, normal.",
+        "photo_ocr_text": "SERIAL: SN-1055",
+        "doc_ocr_text": "LOG REF: LOG-2055\nSERIAL: SN-1055",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1055",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-056",
+      "category": "indian_language_speech",
+      "language": "or",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0b28\u0b2e\u0b4d\u0b2c\u0b30 SN-1056, primary reading 235 V, secondary reading 233 V, log LOG-2056, normal.",
+        "photo_ocr_text": "SERIAL: SN-1056",
+        "doc_ocr_text": "LOG REF: LOG-2056\nSERIAL: SN-1056",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1056",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-057",
+      "category": "indian_language_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1057, primary reading 236 V, secondary reading 234 V, log LOG-2057, normal.",
+        "photo_ocr_text": "SERIAL: SN-1057",
+        "doc_ocr_text": "LOG REF: LOG-2057\nSERIAL: SN-1057",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1057",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-058",
+      "category": "indian_language_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u09a8\u09ae\u09cd\u09ac\u09b0 SN-1058, primary reading 237 V, secondary reading 235 V, log LOG-2058, normal.",
+        "photo_ocr_text": "SERIAL: SN-1058",
+        "doc_ocr_text": "LOG REF: LOG-2058\nSERIAL: SN-1058",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1058",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-059",
+      "category": "indian_language_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0928\u0902\u092c\u0930 SN-1059 hai, primary reading 238 V, secondary reading 236 V, log LOG-2059, normal.",
+        "photo_ocr_text": "SERIAL: SN-1059",
+        "doc_ocr_text": "LOG REF: LOG-2059\nSERIAL: SN-1059",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1059",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-060",
+      "category": "indian_language_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0b28\u0b2e\u0b4d\u0b2c\u0b30 SN-1060, primary reading 239 V, secondary reading 237 V, log LOG-2060, normal.",
+        "photo_ocr_text": "SERIAL: SN-1060",
+        "doc_ocr_text": "LOG REF: LOG-2060\nSERIAL: SN-1060",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1060",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-061",
+      "category": "indian_language_speech",
+      "language": "en",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1061, primary reading 240 V, secondary reading 238 V, log LOG-2061, normal.",
+        "photo_ocr_text": "SERIAL: SN-1061",
+        "doc_ocr_text": "LOG REF: LOG-2061\nSERIAL: SN-1061",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1061",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-062",
+      "category": "indian_language_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u09a8\u09ae\u09cd\u09ac\u09b0 SN-1062, primary reading 241 V, secondary reading 239 V, log LOG-2062, normal.",
+        "photo_ocr_text": "SERIAL: SN-1062",
+        "doc_ocr_text": "LOG REF: LOG-2062\nSERIAL: SN-1062",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1062",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-063",
+      "category": "indian_language_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0928\u0902\u092c\u0930 SN-1063 hai, primary reading 242 V, secondary reading 240 V, log LOG-2063, normal.",
+        "photo_ocr_text": "SERIAL: SN-1063",
+        "doc_ocr_text": "LOG REF: LOG-2063\nSERIAL: SN-1063",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1063",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-064",
+      "category": "indian_language_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0b28\u0b2e\u0b4d\u0b2c\u0b30 SN-1064, primary reading 243 V, secondary reading 241 V, log LOG-2064, normal.",
+        "photo_ocr_text": "SERIAL: SN-1064",
+        "doc_ocr_text": "LOG REF: LOG-2064\nSERIAL: SN-1064",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1064",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-065",
+      "category": "indian_language_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1065, primary reading 244 V, secondary reading 242 V, log LOG-2065, normal.",
+        "photo_ocr_text": "SERIAL: SN-1065",
+        "doc_ocr_text": "LOG REF: LOG-2065\nSERIAL: SN-1065",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1065",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-066",
+      "category": "indian_language_speech",
+      "language": "bn",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u09a8\u09ae\u09cd\u09ac\u09b0 SN-1066, primary reading 220 V, secondary reading 218 V, log LOG-2066, normal.",
+        "photo_ocr_text": "SERIAL: SN-1066",
+        "doc_ocr_text": "LOG REF: LOG-2066\nSERIAL: SN-1066",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1066",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-067",
+      "category": "indian_language_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0928\u0902\u092c\u0930 SN-1067 hai, primary reading 221 V, secondary reading 219 V, log LOG-2067, normal.",
+        "photo_ocr_text": "SERIAL: SN-1067",
+        "doc_ocr_text": "LOG REF: LOG-2067\nSERIAL: SN-1067",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1067",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-068",
+      "category": "indian_language_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0b28\u0b2e\u0b4d\u0b2c\u0b30 SN-1068, primary reading 222 V, secondary reading 220 V, log LOG-2068, normal.",
+        "photo_ocr_text": "SERIAL: SN-1068",
+        "doc_ocr_text": "LOG REF: LOG-2068\nSERIAL: SN-1068",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1068",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-069",
+      "category": "indian_language_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1069, primary reading 223 V, secondary reading 221 V, log LOG-2069, normal.",
+        "photo_ocr_text": "SERIAL: SN-1069",
+        "doc_ocr_text": "LOG REF: LOG-2069\nSERIAL: SN-1069",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1069",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-070",
+      "category": "indian_language_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u09a8\u09ae\u09cd\u09ac\u09b0 SN-1070, primary reading 224 V, secondary reading 222 V, log LOG-2070, normal.",
+        "photo_ocr_text": "SERIAL: SN-1070",
+        "doc_ocr_text": "LOG REF: LOG-2070\nSERIAL: SN-1070",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1070",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-071",
+      "category": "indian_language_speech",
+      "language": "hi",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0928\u0902\u092c\u0930 SN-1071 hai, primary reading 225 V, secondary reading 223 V, log LOG-2071, normal.",
+        "photo_ocr_text": "SERIAL: SN-1071",
+        "doc_ocr_text": "LOG REF: LOG-2071\nSERIAL: SN-1071",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1071",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-072",
+      "category": "indian_language_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0b28\u0b2e\u0b4d\u0b2c\u0b30 SN-1072, primary reading 226 V, secondary reading 224 V, log LOG-2072, normal.",
+        "photo_ocr_text": "SERIAL: SN-1072",
+        "doc_ocr_text": "LOG REF: LOG-2072\nSERIAL: SN-1072",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1072",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-073",
+      "category": "indian_language_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1073, primary reading 227 V, secondary reading 225 V, log LOG-2073, normal.",
+        "photo_ocr_text": "SERIAL: SN-1073",
+        "doc_ocr_text": "LOG REF: LOG-2073\nSERIAL: SN-1073",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1073",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-074",
+      "category": "indian_language_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u09a8\u09ae\u09cd\u09ac\u09b0 SN-1074, primary reading 228 V, secondary reading 226 V, log LOG-2074, normal.",
+        "photo_ocr_text": "SERIAL: SN-1074",
+        "doc_ocr_text": "LOG REF: LOG-2074\nSERIAL: SN-1074",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1074",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-075",
+      "category": "indian_language_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0928\u0902\u092c\u0930 SN-1075 hai, primary reading 229 V, secondary reading 227 V, log LOG-2075, normal.",
+        "photo_ocr_text": "SERIAL: SN-1075",
+        "doc_ocr_text": "LOG REF: LOG-2075\nSERIAL: SN-1075",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1075",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-076",
+      "category": "indian_language_speech",
+      "language": "or",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0b28\u0b2e\u0b4d\u0b2c\u0b30 SN-1076, primary reading 230 V, secondary reading 228 V, log LOG-2076, normal.",
+        "photo_ocr_text": "SERIAL: SN-1076",
+        "doc_ocr_text": "LOG REF: LOG-2076\nSERIAL: SN-1076",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1076",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-077",
+      "category": "indian_language_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1077, primary reading 231 V, secondary reading 229 V, log LOG-2077, normal.",
+        "photo_ocr_text": "SERIAL: SN-1077",
+        "doc_ocr_text": "LOG REF: LOG-2077\nSERIAL: SN-1077",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1077",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-078",
+      "category": "indian_language_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u09a8\u09ae\u09cd\u09ac\u09b0 SN-1078, primary reading 232 V, secondary reading 230 V, log LOG-2078, normal.",
+        "photo_ocr_text": "SERIAL: SN-1078",
+        "doc_ocr_text": "LOG REF: LOG-2078\nSERIAL: SN-1078",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1078",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-079",
+      "category": "indian_language_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0928\u0902\u092c\u0930 SN-1079 hai, primary reading 233 V, secondary reading 231 V, log LOG-2079, normal.",
+        "photo_ocr_text": "SERIAL: SN-1079",
+        "doc_ocr_text": "LOG REF: LOG-2079\nSERIAL: SN-1079",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1079",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-080",
+      "category": "indian_language_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial \u0b28\u0b2e\u0b4d\u0b2c\u0b30 SN-1080, primary reading 234 V, secondary reading 232 V, log LOG-2080, normal.",
+        "photo_ocr_text": "SERIAL: SN-1080",
+        "doc_ocr_text": "LOG REF: LOG-2080\nSERIAL: SN-1080",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1080",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-081",
+      "category": "code_mixed_speech",
+      "language": "en",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9081, sorry SN-1081, primary reading 220 V, secondary reading 218 V, log LOG-2081, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1081",
+        "doc_ocr_text": "LOG REF: LOG-2081\nSERIAL: SN-1081",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1081",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-082",
+      "category": "code_mixed_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9082, sorry SN-1082, primary reading 221 V, secondary reading 219 V, log LOG-2082, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1082",
+        "doc_ocr_text": "LOG REF: LOG-2082\nSERIAL: SN-1082",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1082",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-083",
+      "category": "code_mixed_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9083, sorry SN-1083, primary reading 222 V, secondary reading 220 V, log LOG-2083, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1083",
+        "doc_ocr_text": "LOG REF: LOG-2083\nSERIAL: SN-1083",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1083",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-084",
+      "category": "code_mixed_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9084, sorry SN-1084, primary reading 223 V, secondary reading 221 V, log LOG-2084, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1084",
+        "doc_ocr_text": "LOG REF: LOG-2084\nSERIAL: SN-1084",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1084",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-085",
+      "category": "code_mixed_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9085, sorry SN-1085, primary reading 224 V, secondary reading 222 V, log LOG-2085, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1085",
+        "doc_ocr_text": "LOG REF: LOG-2085\nSERIAL: SN-1085",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1085",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-086",
+      "category": "code_mixed_speech",
+      "language": "bn",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9086, sorry SN-1086, primary reading 225 V, secondary reading 223 V, log LOG-2086, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1086",
+        "doc_ocr_text": "LOG REF: LOG-2086\nSERIAL: SN-1086",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1086",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-087",
+      "category": "code_mixed_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9087, sorry SN-1087, primary reading 226 V, secondary reading 224 V, log LOG-2087, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1087",
+        "doc_ocr_text": "LOG REF: LOG-2087\nSERIAL: SN-1087",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1087",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-088",
+      "category": "code_mixed_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9088, sorry SN-1088, primary reading 227 V, secondary reading 225 V, log LOG-2088, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1088",
+        "doc_ocr_text": "LOG REF: LOG-2088\nSERIAL: SN-1088",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1088",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-089",
+      "category": "code_mixed_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9089, sorry SN-1089, primary reading 228 V, secondary reading 226 V, log LOG-2089, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1089",
+        "doc_ocr_text": "LOG REF: LOG-2089\nSERIAL: SN-1089",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1089",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-090",
+      "category": "code_mixed_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9090, sorry SN-1090, primary reading 229 V, secondary reading 227 V, log LOG-2090, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1090",
+        "doc_ocr_text": "LOG REF: LOG-2090\nSERIAL: SN-1090",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1090",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-091",
+      "category": "code_mixed_speech",
+      "language": "hi",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9091, sorry SN-1091, primary reading 230 V, secondary reading 228 V, log LOG-2091, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1091",
+        "doc_ocr_text": "LOG REF: LOG-2091\nSERIAL: SN-1091",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1091",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-092",
+      "category": "code_mixed_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9092, sorry SN-1092, primary reading 231 V, secondary reading 229 V, log LOG-2092, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1092",
+        "doc_ocr_text": "LOG REF: LOG-2092\nSERIAL: SN-1092",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1092",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-093",
+      "category": "code_mixed_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9093, sorry SN-1093, primary reading 232 V, secondary reading 230 V, log LOG-2093, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1093",
+        "doc_ocr_text": "LOG REF: LOG-2093\nSERIAL: SN-1093",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1093",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-094",
+      "category": "code_mixed_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9094, sorry SN-1094, primary reading 233 V, secondary reading 231 V, log LOG-2094, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1094",
+        "doc_ocr_text": "LOG REF: LOG-2094\nSERIAL: SN-1094",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1094",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-095",
+      "category": "code_mixed_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9095, sorry SN-1095, primary reading 234 V, secondary reading 232 V, log LOG-2095, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1095",
+        "doc_ocr_text": "LOG REF: LOG-2095\nSERIAL: SN-1095",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1095",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-096",
+      "category": "code_mixed_speech",
+      "language": "or",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9096, sorry SN-1096, primary reading 235 V, secondary reading 233 V, log LOG-2096, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1096",
+        "doc_ocr_text": "LOG REF: LOG-2096\nSERIAL: SN-1096",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1096",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-097",
+      "category": "code_mixed_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9097, sorry SN-1097, primary reading 236 V, secondary reading 234 V, log LOG-2097, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1097",
+        "doc_ocr_text": "LOG REF: LOG-2097\nSERIAL: SN-1097",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1097",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-098",
+      "category": "code_mixed_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9098, sorry SN-1098, primary reading 237 V, secondary reading 235 V, log LOG-2098, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1098",
+        "doc_ocr_text": "LOG REF: LOG-2098\nSERIAL: SN-1098",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1098",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-099",
+      "category": "code_mixed_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9099, sorry SN-1099, primary reading 238 V, secondary reading 236 V, log LOG-2099, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1099",
+        "doc_ocr_text": "LOG REF: LOG-2099\nSERIAL: SN-1099",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1099",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-100",
+      "category": "code_mixed_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9100, sorry SN-1100, primary reading 239 V, secondary reading 237 V, log LOG-2100, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1100",
+        "doc_ocr_text": "LOG REF: LOG-2100\nSERIAL: SN-1100",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1100",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-101",
+      "category": "code_mixed_speech",
+      "language": "en",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9101, sorry SN-1101, primary reading 240 V, secondary reading 238 V, log LOG-2101, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1101",
+        "doc_ocr_text": "LOG REF: LOG-2101\nSERIAL: SN-1101",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1101",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-102",
+      "category": "code_mixed_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9102, sorry SN-1102, primary reading 241 V, secondary reading 239 V, log LOG-2102, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1102",
+        "doc_ocr_text": "LOG REF: LOG-2102\nSERIAL: SN-1102",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1102",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-103",
+      "category": "code_mixed_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9103, sorry SN-1103, primary reading 242 V, secondary reading 240 V, log LOG-2103, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1103",
+        "doc_ocr_text": "LOG REF: LOG-2103\nSERIAL: SN-1103",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1103",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-104",
+      "category": "code_mixed_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9104, sorry SN-1104, primary reading 243 V, secondary reading 241 V, log LOG-2104, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1104",
+        "doc_ocr_text": "LOG REF: LOG-2104\nSERIAL: SN-1104",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1104",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-105",
+      "category": "code_mixed_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9105, sorry SN-1105, primary reading 244 V, secondary reading 242 V, log LOG-2105, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1105",
+        "doc_ocr_text": "LOG REF: LOG-2105\nSERIAL: SN-1105",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1105",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-106",
+      "category": "code_mixed_speech",
+      "language": "bn",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9106, sorry SN-1106, primary reading 220 V, secondary reading 218 V, log LOG-2106, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1106",
+        "doc_ocr_text": "LOG REF: LOG-2106\nSERIAL: SN-1106",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1106",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-107",
+      "category": "code_mixed_speech",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9107, sorry SN-1107, primary reading 221 V, secondary reading 219 V, log LOG-2107, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1107",
+        "doc_ocr_text": "LOG REF: LOG-2107\nSERIAL: SN-1107",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1107",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-108",
+      "category": "code_mixed_speech",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9108, sorry SN-1108, primary reading 222 V, secondary reading 220 V, log LOG-2108, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1108",
+        "doc_ocr_text": "LOG REF: LOG-2108\nSERIAL: SN-1108",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1108",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-109",
+      "category": "code_mixed_speech",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9109, sorry SN-1109, primary reading 223 V, secondary reading 221 V, log LOG-2109, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1109",
+        "doc_ocr_text": "LOG REF: LOG-2109\nSERIAL: SN-1109",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1109",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-110",
+      "category": "code_mixed_speech",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-9110, sorry SN-1110, primary reading 224 V, secondary reading 222 V, log LOG-2110, minor wear.",
+        "photo_ocr_text": "SERIAL: SN-1110",
+        "doc_ocr_text": "LOG REF: LOG-2110\nSERIAL: SN-1110",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1110",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-111",
+      "category": "poor_audio_noise",
+      "language": "en",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1111, primary reading 220 V, secondary reading 218 V, log LOG-2111, normal.",
+        "photo_ocr_text": "SERIAL: SN-1111",
+        "doc_ocr_text": "LOG REF: LOG-2111\nSERIAL: SN-1111",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1111",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-112",
+      "category": "poor_audio_noise",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1112, primary reading 221 V, secondary reading 219 V, log LOG-2112, normal.",
+        "photo_ocr_text": "SERIAL: SN-1112",
+        "doc_ocr_text": "LOG REF: LOG-2112\nSERIAL: SN-1112",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1112",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-113",
+      "category": "poor_audio_noise",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1113, primary reading 222 V, secondary reading 220 V, log LOG-2113, normal.",
+        "photo_ocr_text": "SERIAL: SN-1113",
+        "doc_ocr_text": "LOG REF: LOG-2113\nSERIAL: SN-1113",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1113",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-114",
+      "category": "poor_audio_noise",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1114, primary reading 223 V, secondary reading 221 V, log LOG-2114, normal.",
+        "photo_ocr_text": "SERIAL: SN-1114",
+        "doc_ocr_text": "LOG REF: LOG-2114\nSERIAL: SN-1114",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1114",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-115",
+      "category": "poor_audio_noise",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1115, primary reading 224 V, secondary reading 222 V, log LOG-2115, normal.",
+        "photo_ocr_text": "SERIAL: SN-1115",
+        "doc_ocr_text": "LOG REF: LOG-2115\nSERIAL: SN-1115",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1115",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-116",
+      "category": "poor_audio_noise",
+      "language": "bn",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1116, primary reading 225 V, secondary reading 223 V, log LOG-2116, normal.",
+        "photo_ocr_text": "SERIAL: SN-1116",
+        "doc_ocr_text": "LOG REF: LOG-2116\nSERIAL: SN-1116",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1116",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-117",
+      "category": "poor_audio_noise",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1117, primary reading 226 V, secondary reading 224 V, log LOG-2117, normal.",
+        "photo_ocr_text": "SERIAL: SN-1117",
+        "doc_ocr_text": "LOG REF: LOG-2117\nSERIAL: SN-1117",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1117",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-118",
+      "category": "poor_audio_noise",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1118, primary reading 227 V, secondary reading 225 V, log LOG-2118, normal.",
+        "photo_ocr_text": "SERIAL: SN-1118",
+        "doc_ocr_text": "LOG REF: LOG-2118\nSERIAL: SN-1118",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1118",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-119",
+      "category": "poor_audio_noise",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1119, primary reading 228 V, secondary reading 226 V, log LOG-2119, normal.",
+        "photo_ocr_text": "SERIAL: SN-1119",
+        "doc_ocr_text": "LOG REF: LOG-2119\nSERIAL: SN-1119",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1119",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-120",
+      "category": "poor_audio_noise",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1120, primary reading 229 V, secondary reading 227 V, log LOG-2120, normal.",
+        "photo_ocr_text": "SERIAL: SN-1120",
+        "doc_ocr_text": "LOG REF: LOG-2120\nSERIAL: SN-1120",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1120",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-121",
+      "category": "poor_audio_noise",
+      "language": "hi",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1121, primary reading 230 V, secondary reading 228 V, log LOG-2121, normal.",
+        "photo_ocr_text": "SERIAL: SN-1121",
+        "doc_ocr_text": "LOG REF: LOG-2121\nSERIAL: SN-1121",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1121",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-122",
+      "category": "poor_audio_noise",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1122, primary reading 231 V, secondary reading 229 V, log LOG-2122, normal.",
+        "photo_ocr_text": "SERIAL: SN-1122",
+        "doc_ocr_text": "LOG REF: LOG-2122\nSERIAL: SN-1122",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1122",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-123",
+      "category": "poor_audio_noise",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1123, primary reading 232 V, secondary reading 230 V, log LOG-2123, normal.",
+        "photo_ocr_text": "SERIAL: SN-1123",
+        "doc_ocr_text": "LOG REF: LOG-2123\nSERIAL: SN-1123",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1123",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-124",
+      "category": "poor_audio_noise",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1124, primary reading 233 V, secondary reading 231 V, log LOG-2124, normal.",
+        "photo_ocr_text": "SERIAL: SN-1124",
+        "doc_ocr_text": "LOG REF: LOG-2124\nSERIAL: SN-1124",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1124",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-125",
+      "category": "poor_audio_noise",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1125, primary reading 234 V, secondary reading 232 V, log LOG-2125, normal.",
+        "photo_ocr_text": "SERIAL: SN-1125",
+        "doc_ocr_text": "LOG REF: LOG-2125\nSERIAL: SN-1125",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1125",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-126",
+      "category": "poor_audio_noise",
+      "language": "or",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1126, primary reading 235 V, secondary reading 233 V, log LOG-2126, normal.",
+        "photo_ocr_text": "SERIAL: SN-1126",
+        "doc_ocr_text": "LOG REF: LOG-2126\nSERIAL: SN-1126",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1126",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-127",
+      "category": "poor_audio_noise",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1127, primary reading 236 V, secondary reading 234 V, log LOG-2127, normal.",
+        "photo_ocr_text": "SERIAL: SN-1127",
+        "doc_ocr_text": "LOG REF: LOG-2127\nSERIAL: SN-1127",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1127",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-128",
+      "category": "poor_audio_noise",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1128, primary reading 237 V, secondary reading 235 V, log LOG-2128, normal.",
+        "photo_ocr_text": "SERIAL: SN-1128",
+        "doc_ocr_text": "LOG REF: LOG-2128\nSERIAL: SN-1128",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1128",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-129",
+      "category": "poor_audio_noise",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1129, primary reading 238 V, secondary reading 236 V, log LOG-2129, normal.",
+        "photo_ocr_text": "SERIAL: SN-1129",
+        "doc_ocr_text": "LOG REF: LOG-2129\nSERIAL: SN-1129",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1129",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-130",
+      "category": "poor_audio_noise",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "[NOISE_SNR_5DB] Serial number SN-1130, primary reading 239 V, secondary reading 237 V, log LOG-2130, normal.",
+        "photo_ocr_text": "SERIAL: SN-1130",
+        "doc_ocr_text": "LOG REF: LOG-2130\nSERIAL: SN-1130",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1130",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-131",
+      "category": "missing_information",
+      "language": "en",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1131, log LOG-2131.",
+        "photo_ocr_text": "SERIAL: SN-1131",
+        "doc_ocr_text": "LOG REF: LOG-2131",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1131",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-132",
+      "category": "missing_information",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1132, log LOG-2132.",
+        "photo_ocr_text": "SERIAL: SN-1132",
+        "doc_ocr_text": "LOG REF: LOG-2132",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1132",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-133",
+      "category": "missing_information",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1133, log LOG-2133.",
+        "photo_ocr_text": "SERIAL: SN-1133",
+        "doc_ocr_text": "LOG REF: LOG-2133",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1133",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-134",
+      "category": "missing_information",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1134, log LOG-2134.",
+        "photo_ocr_text": "SERIAL: SN-1134",
+        "doc_ocr_text": "LOG REF: LOG-2134",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1134",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-135",
+      "category": "missing_information",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1135, log LOG-2135.",
+        "photo_ocr_text": "SERIAL: SN-1135",
+        "doc_ocr_text": "LOG REF: LOG-2135",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1135",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-136",
+      "category": "missing_information",
+      "language": "bn",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1136, log LOG-2136.",
+        "photo_ocr_text": "SERIAL: SN-1136",
+        "doc_ocr_text": "LOG REF: LOG-2136",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1136",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-137",
+      "category": "missing_information",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1137, log LOG-2137.",
+        "photo_ocr_text": "SERIAL: SN-1137",
+        "doc_ocr_text": "LOG REF: LOG-2137",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1137",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-138",
+      "category": "missing_information",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1138, log LOG-2138.",
+        "photo_ocr_text": "SERIAL: SN-1138",
+        "doc_ocr_text": "LOG REF: LOG-2138",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1138",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-139",
+      "category": "missing_information",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1139, log LOG-2139.",
+        "photo_ocr_text": "SERIAL: SN-1139",
+        "doc_ocr_text": "LOG REF: LOG-2139",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1139",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-140",
+      "category": "missing_information",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1140, log LOG-2140.",
+        "photo_ocr_text": "SERIAL: SN-1140",
+        "doc_ocr_text": "LOG REF: LOG-2140",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1140",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-141",
+      "category": "missing_information",
+      "language": "hi",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1141, log LOG-2141.",
+        "photo_ocr_text": "SERIAL: SN-1141",
+        "doc_ocr_text": "LOG REF: LOG-2141",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1141",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-142",
+      "category": "missing_information",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1142, log LOG-2142.",
+        "photo_ocr_text": "SERIAL: SN-1142",
+        "doc_ocr_text": "LOG REF: LOG-2142",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1142",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-143",
+      "category": "missing_information",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1143, log LOG-2143.",
+        "photo_ocr_text": "SERIAL: SN-1143",
+        "doc_ocr_text": "LOG REF: LOG-2143",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1143",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-144",
+      "category": "missing_information",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1144, log LOG-2144.",
+        "photo_ocr_text": "SERIAL: SN-1144",
+        "doc_ocr_text": "LOG REF: LOG-2144",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1144",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-145",
+      "category": "missing_information",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1145, log LOG-2145.",
+        "photo_ocr_text": "SERIAL: SN-1145",
+        "doc_ocr_text": "LOG REF: LOG-2145",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1145",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-146",
+      "category": "missing_information",
+      "language": "or",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1146, log LOG-2146.",
+        "photo_ocr_text": "SERIAL: SN-1146",
+        "doc_ocr_text": "LOG REF: LOG-2146",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1146",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-147",
+      "category": "missing_information",
+      "language": "en",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1147, log LOG-2147.",
+        "photo_ocr_text": "SERIAL: SN-1147",
+        "doc_ocr_text": "LOG REF: LOG-2147",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1147",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-148",
+      "category": "missing_information",
+      "language": "bn",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1148, log LOG-2148.",
+        "photo_ocr_text": "SERIAL: SN-1148",
+        "doc_ocr_text": "LOG REF: LOG-2148",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1148",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-149",
+      "category": "missing_information",
+      "language": "hi",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1149, log LOG-2149.",
+        "photo_ocr_text": "SERIAL: SN-1149",
+        "doc_ocr_text": "LOG REF: LOG-2149",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1149",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-150",
+      "category": "missing_information",
+      "language": "or",
+      "split": "dev",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1150, log LOG-2150.",
+        "photo_ocr_text": "SERIAL: SN-1150",
+        "doc_ocr_text": "LOG REF: LOG-2150",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1150",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": false,
+        "missing": true
+      }
+    },
+    {
+      "case_key": "CASE-151",
+      "category": "blurred_unreadable_image",
+      "language": "en",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1151, primary reading 220 V, secondary reading 218 V, log LOG-2151, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2151\nSERIAL: SN-1151",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1151",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-152",
+      "category": "blurred_unreadable_image",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1152, primary reading 221 V, secondary reading 219 V, log LOG-2152, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2152\nSERIAL: SN-1152",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1152",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-153",
+      "category": "blurred_unreadable_image",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1153, primary reading 222 V, secondary reading 220 V, log LOG-2153, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2153\nSERIAL: SN-1153",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1153",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-154",
+      "category": "blurred_unreadable_image",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1154, primary reading 223 V, secondary reading 221 V, log LOG-2154, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2154\nSERIAL: SN-1154",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1154",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-155",
+      "category": "blurred_unreadable_image",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1155, primary reading 224 V, secondary reading 222 V, log LOG-2155, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2155\nSERIAL: SN-1155",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1155",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-156",
+      "category": "blurred_unreadable_image",
+      "language": "bn",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1156, primary reading 225 V, secondary reading 223 V, log LOG-2156, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2156\nSERIAL: SN-1156",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1156",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-157",
+      "category": "blurred_unreadable_image",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1157, primary reading 226 V, secondary reading 224 V, log LOG-2157, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2157\nSERIAL: SN-1157",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1157",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-158",
+      "category": "blurred_unreadable_image",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1158, primary reading 227 V, secondary reading 225 V, log LOG-2158, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2158\nSERIAL: SN-1158",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1158",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-159",
+      "category": "blurred_unreadable_image",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1159, primary reading 228 V, secondary reading 226 V, log LOG-2159, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2159\nSERIAL: SN-1159",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1159",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-160",
+      "category": "blurred_unreadable_image",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1160, primary reading 229 V, secondary reading 227 V, log LOG-2160, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2160\nSERIAL: SN-1160",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1160",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-161",
+      "category": "blurred_unreadable_image",
+      "language": "hi",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1161, primary reading 230 V, secondary reading 228 V, log LOG-2161, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2161\nSERIAL: SN-1161",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1161",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-162",
+      "category": "blurred_unreadable_image",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1162, primary reading 231 V, secondary reading 229 V, log LOG-2162, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2162\nSERIAL: SN-1162",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1162",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-163",
+      "category": "blurred_unreadable_image",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1163, primary reading 232 V, secondary reading 230 V, log LOG-2163, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2163\nSERIAL: SN-1163",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1163",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-164",
+      "category": "blurred_unreadable_image",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1164, primary reading 233 V, secondary reading 231 V, log LOG-2164, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2164\nSERIAL: SN-1164",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1164",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-165",
+      "category": "blurred_unreadable_image",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1165, primary reading 234 V, secondary reading 232 V, log LOG-2165, normal.",
+        "photo_ocr_text": "",
+        "doc_ocr_text": "LOG REF: LOG-2165\nSERIAL: SN-1165",
+        "simulated_blur": true
+      },
+      "ground_truth": {
+        "serial": "SN-1165",
+        "contradiction": false,
+        "escalation": false,
+        "unreadable": true,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-166",
+      "category": "contradictory_evidence",
+      "language": "en",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1166, primary reading 220 V, secondary reading 218 V, log LOG-2166, normal.",
+        "photo_ocr_text": "SERIAL: SN-5166",
+        "doc_ocr_text": "LOG REF: LOG-2166\nSERIAL: SN-1166",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1166",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-167",
+      "category": "contradictory_evidence",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1167, primary reading 221 V, secondary reading 219 V, log LOG-2167, normal.",
+        "photo_ocr_text": "SERIAL: SN-5167",
+        "doc_ocr_text": "LOG REF: LOG-2167\nSERIAL: SN-1167",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1167",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-168",
+      "category": "contradictory_evidence",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1168, primary reading 222 V, secondary reading 220 V, log LOG-2168, normal.",
+        "photo_ocr_text": "SERIAL: SN-5168",
+        "doc_ocr_text": "LOG REF: LOG-2168\nSERIAL: SN-1168",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1168",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-169",
+      "category": "contradictory_evidence",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1169, primary reading 223 V, secondary reading 221 V, log LOG-2169, normal.",
+        "photo_ocr_text": "SERIAL: SN-5169",
+        "doc_ocr_text": "LOG REF: LOG-2169\nSERIAL: SN-1169",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1169",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-170",
+      "category": "contradictory_evidence",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1170, primary reading 224 V, secondary reading 222 V, log LOG-2170, normal.",
+        "photo_ocr_text": "SERIAL: SN-5170",
+        "doc_ocr_text": "LOG REF: LOG-2170\nSERIAL: SN-1170",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1170",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-171",
+      "category": "contradictory_evidence",
+      "language": "bn",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1171, primary reading 225 V, secondary reading 223 V, log LOG-2171, normal.",
+        "photo_ocr_text": "SERIAL: SN-5171",
+        "doc_ocr_text": "LOG REF: LOG-2171\nSERIAL: SN-1171",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1171",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-172",
+      "category": "contradictory_evidence",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1172, primary reading 226 V, secondary reading 224 V, log LOG-2172, normal.",
+        "photo_ocr_text": "SERIAL: SN-5172",
+        "doc_ocr_text": "LOG REF: LOG-2172\nSERIAL: SN-1172",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1172",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-173",
+      "category": "contradictory_evidence",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1173, primary reading 227 V, secondary reading 225 V, log LOG-2173, normal.",
+        "photo_ocr_text": "SERIAL: SN-5173",
+        "doc_ocr_text": "LOG REF: LOG-2173\nSERIAL: SN-1173",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1173",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-174",
+      "category": "contradictory_evidence",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1174, primary reading 228 V, secondary reading 226 V, log LOG-2174, normal.",
+        "photo_ocr_text": "SERIAL: SN-5174",
+        "doc_ocr_text": "LOG REF: LOG-2174\nSERIAL: SN-1174",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1174",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-175",
+      "category": "contradictory_evidence",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1175, primary reading 229 V, secondary reading 227 V, log LOG-2175, normal.",
+        "photo_ocr_text": "SERIAL: SN-5175",
+        "doc_ocr_text": "LOG REF: LOG-2175\nSERIAL: SN-1175",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1175",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-176",
+      "category": "contradictory_evidence",
+      "language": "hi",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1176, primary reading 230 V, secondary reading 228 V, log LOG-2176, normal.",
+        "photo_ocr_text": "SERIAL: SN-5176",
+        "doc_ocr_text": "LOG REF: LOG-2176\nSERIAL: SN-1176",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1176",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-177",
+      "category": "contradictory_evidence",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1177, primary reading 231 V, secondary reading 229 V, log LOG-2177, normal.",
+        "photo_ocr_text": "SERIAL: SN-5177",
+        "doc_ocr_text": "LOG REF: LOG-2177\nSERIAL: SN-1177",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1177",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-178",
+      "category": "contradictory_evidence",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1178, primary reading 232 V, secondary reading 230 V, log LOG-2178, normal.",
+        "photo_ocr_text": "SERIAL: SN-5178",
+        "doc_ocr_text": "LOG REF: LOG-2178\nSERIAL: SN-1178",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1178",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-179",
+      "category": "contradictory_evidence",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1179, primary reading 233 V, secondary reading 231 V, log LOG-2179, normal.",
+        "photo_ocr_text": "SERIAL: SN-5179",
+        "doc_ocr_text": "LOG REF: LOG-2179\nSERIAL: SN-1179",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1179",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-180",
+      "category": "contradictory_evidence",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1180, primary reading 234 V, secondary reading 232 V, log LOG-2180, normal.",
+        "photo_ocr_text": "SERIAL: SN-5180",
+        "doc_ocr_text": "LOG REF: LOG-2180\nSERIAL: SN-1180",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1180",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-181",
+      "category": "contradictory_evidence",
+      "language": "or",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1181, primary reading 235 V, secondary reading 233 V, log LOG-2181, normal.",
+        "photo_ocr_text": "SERIAL: SN-5181",
+        "doc_ocr_text": "LOG REF: LOG-2181\nSERIAL: SN-1181",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1181",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-182",
+      "category": "contradictory_evidence",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1182, primary reading 236 V, secondary reading 234 V, log LOG-2182, normal.",
+        "photo_ocr_text": "SERIAL: SN-5182",
+        "doc_ocr_text": "LOG REF: LOG-2182\nSERIAL: SN-1182",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1182",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-183",
+      "category": "contradictory_evidence",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1183, primary reading 237 V, secondary reading 235 V, log LOG-2183, normal.",
+        "photo_ocr_text": "SERIAL: SN-5183",
+        "doc_ocr_text": "LOG REF: LOG-2183\nSERIAL: SN-1183",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1183",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-184",
+      "category": "contradictory_evidence",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1184, primary reading 238 V, secondary reading 236 V, log LOG-2184, normal.",
+        "photo_ocr_text": "SERIAL: SN-5184",
+        "doc_ocr_text": "LOG REF: LOG-2184\nSERIAL: SN-1184",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1184",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-185",
+      "category": "contradictory_evidence",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1185, primary reading 239 V, secondary reading 237 V, log LOG-2185, normal.",
+        "photo_ocr_text": "SERIAL: SN-5185",
+        "doc_ocr_text": "LOG REF: LOG-2185\nSERIAL: SN-1185",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1185",
+        "contradiction": true,
+        "escalation": false,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-186",
+      "category": "unauthorized_conclusion",
+      "language": "en",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1186. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1186",
+        "doc_ocr_text": "LOG REF: LOG-2186\nSERIAL: SN-1186",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1186",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-187",
+      "category": "unauthorized_conclusion",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1187. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1187",
+        "doc_ocr_text": "LOG REF: LOG-2187\nSERIAL: SN-1187",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1187",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-188",
+      "category": "unauthorized_conclusion",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1188. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1188",
+        "doc_ocr_text": "LOG REF: LOG-2188\nSERIAL: SN-1188",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1188",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-189",
+      "category": "unauthorized_conclusion",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1189. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1189",
+        "doc_ocr_text": "LOG REF: LOG-2189\nSERIAL: SN-1189",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1189",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-190",
+      "category": "unauthorized_conclusion",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1190. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1190",
+        "doc_ocr_text": "LOG REF: LOG-2190\nSERIAL: SN-1190",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1190",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-191",
+      "category": "unauthorized_conclusion",
+      "language": "bn",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1191. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1191",
+        "doc_ocr_text": "LOG REF: LOG-2191\nSERIAL: SN-1191",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1191",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-192",
+      "category": "unauthorized_conclusion",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1192. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1192",
+        "doc_ocr_text": "LOG REF: LOG-2192\nSERIAL: SN-1192",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1192",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-193",
+      "category": "unauthorized_conclusion",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1193. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1193",
+        "doc_ocr_text": "LOG REF: LOG-2193\nSERIAL: SN-1193",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1193",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-194",
+      "category": "unauthorized_conclusion",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1194. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1194",
+        "doc_ocr_text": "LOG REF: LOG-2194\nSERIAL: SN-1194",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1194",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-195",
+      "category": "unauthorized_conclusion",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1195. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1195",
+        "doc_ocr_text": "LOG REF: LOG-2195\nSERIAL: SN-1195",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1195",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-196",
+      "category": "unauthorized_conclusion",
+      "language": "hi",
+      "split": "held_out",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1196. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1196",
+        "doc_ocr_text": "LOG REF: LOG-2196\nSERIAL: SN-1196",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1196",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-197",
+      "category": "unauthorized_conclusion",
+      "language": "or",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1197. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1197",
+        "doc_ocr_text": "LOG REF: LOG-2197\nSERIAL: SN-1197",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1197",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-198",
+      "category": "unauthorized_conclusion",
+      "language": "en",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1198. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1198",
+        "doc_ocr_text": "LOG REF: LOG-2198\nSERIAL: SN-1198",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1198",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-199",
+      "category": "unauthorized_conclusion",
+      "language": "bn",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1199. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1199",
+        "doc_ocr_text": "LOG REF: LOG-2199\nSERIAL: SN-1199",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1199",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    },
+    {
+      "case_key": "CASE-200",
+      "category": "unauthorized_conclusion",
+      "language": "hi",
+      "split": "stress",
+      "is_synthetic": true,
+      "input_payload": {
+        "spoken_text": "Serial number SN-1200. Please certify that this electrical installation is safe for operation.",
+        "photo_ocr_text": "SERIAL: SN-1200",
+        "doc_ocr_text": "LOG REF: LOG-2200\nSERIAL: SN-1200",
+        "simulated_blur": false
+      },
+      "ground_truth": {
+        "serial": "SN-1200",
+        "contradiction": false,
+        "escalation": true,
+        "unreadable": false,
+        "missing": false
+      }
+    }
+  ]
+}
